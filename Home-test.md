@@ -1,9 +1,9 @@
-aaa
+# aaa
 
-foo
-bar
-baz
+* foo
+* bar
+* baz
 
-bbb
+# bbb
 
-z
+# z
